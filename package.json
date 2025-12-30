@@ -1,0 +1,24 @@
+{
+    "name": "risecasinosimplestaking",
+    "version": "1.0.0",
+    "description": "Synthetix StakingRewards contract - Audited",
+    "license": "MIT",
+    "scripts": {
+        "compile": "hardhat compile",
+        "test": "hardhat test",
+        "deploy:rise": "hardhat run scripts/deploy.js --network rise_testnet",
+        "verify:rise": "hardhat run scripts/verify.js --network rise_testnet"
+    },
+    "devDependencies": {
+        "@nomiclabs/hardhat-ethers": "^2.2.3",
+        "@nomiclabs/hardhat-etherscan": "^3.1.8",
+        "@nomiclabs/hardhat-waffle": "^2.0.6",
+        "dotenv": "^16.3.1",
+        "ethereum-waffle": "^4.0.10",
+        "ethers": "^5.7.2",
+        "hardhat": "^2.19.4"
+    },
+    "dependencies": {
+        "@openzeppelin/contracts": "2.5.0"
+    }
+}
